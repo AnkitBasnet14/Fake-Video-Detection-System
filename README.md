@@ -1,0 +1,1 @@
+This project develops a Fake Video Detection System using a CNN–BiLSTM deep learning model. It analyses video frames and their temporal patterns to identify manipulation. Trained on a large dataset, the system accurately classifies videos as real or fake through a simple web-based interface.
